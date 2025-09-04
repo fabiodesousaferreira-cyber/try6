@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "john-smith",
+    "name": "Prof. John Smith",
+    "affiliation": "MIT",
+    "topic": "Materials for Energy Storage",
+    "bio": "Pioneer in next\u2011gen batteries and ion-conducting materials.",
+    "initials": "JS"
+  },
+  {
+    "slug": "nguyen-van-a",
+    "name": "Dr. Nguyen Van A",
+    "affiliation": "Vietnam National University",
+    "topic": "Functional Coatings",
+    "bio": "Researches multifunctional protective and antimicrobial coatings.",
+    "initials": "NA"
+  },
+  {
+    "slug": "maria-silva",
+    "name": "Prof. Maria Silva",
+    "affiliation": "University of Porto",
+    "topic": "Advanced Nanomaterials",
+    "bio": "Works on synthesis and characterization of nanostructured materials.",
+    "initials": "MS"
+  },
+  {
+    "slug": "filipe-fernandes",
+    "name": "Prof. Filipe Fernandes",
+    "affiliation": "University of Coimbra",
+    "topic": "Tribological and Surface Engineering of Advanced Materials",
+    "bio": "Focus on thin films, tribology, and surface engineering for industry.",
+    "initials": "FF"
+  },
+  {
+    "slug": "fabio-ferreira",
+    "name": "Prof. Fabio Ferreira",
+    "affiliation": "University of Coimbra",
+    "topic": "Nanostructured Coatings and Smart Materials",
+    "bio": "Develops smart functional coatings and nano\u2011enabled surfaces.",
+    "initials": "FF"
+  }
+]
